@@ -4,6 +4,10 @@ A static, browser-based explorer for the [Global Building Atlas (GBA)](https://g
 
 The application has no backend, database, API key, or authentication. It can be served from any static host and deploys to GitHub Pages out of the box.
 
+### app
+[Global Building Atlas Tile Explorer](https://dannyravi.github.io/Global-Building-Atlas-Tile-Explorer/)
+
+
 ![Explorer overview](docs/explorer-desktop.png)
 
 ## Features
