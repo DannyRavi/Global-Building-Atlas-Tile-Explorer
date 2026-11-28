@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "repository": "zhu-xlab/GBA.LoD1",
+  "branch": "main",
+  "tileSizeDegrees": 5,
+  "grid": {
+    "longitudeIntervals": 72,
+    "latitudeIntervals": 36,
+    "totalTiles": 2592
+  },
+  "inputFiles": {
+    "LoD1": "LOD1.md",
+    "Polygon": "Polygon.md"
+  },
+  "datasets": {
+    "LoD1": {
+      "files": 922,
+      "uniqueTiles": 922,
+      "continents": {
+        "africa": 176,
+        "asiaeast": 128,
+        "asiawest": 130,
+        "europe": 94,
+        "northamerica": 179,
+        "oceania": 114,
+        "southamerica": 101
+      },
+      "invalidFilenames": 0,
+      "duplicateEntries": 0,
+      "unmatchedEntries": 0,
+      "multiContinentTiles": 0
+    },
+    "Polygon": {
+      "files": 922,
+      "uniqueTiles": 922,
+      "continents": {
+        "africa": 176,
+        "asiaeast": 128,
+        "asiawest": 130,
+        "europe": 94,
+        "northamerica": 179,
+        "oceania": 114,
+        "southamerica": 101
+      },
+      "invalidFilenames": 0,
+      "duplicateEntries": 0,
+      "unmatchedEntries": 0,
+      "multiContinentTiles": 0
+    }
+  },
+  "availability": {
+    "totalTiles": 2592,
+    "withBoth": 922,
+    "onlyLod1": 0,
+    "onlyPolygon": 0,
+    "withNeither": 1670,
+    "withAnyData": 922
+  },
+  "issues": []
+}
